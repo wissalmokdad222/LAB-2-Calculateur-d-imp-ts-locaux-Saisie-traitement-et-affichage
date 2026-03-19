@@ -6,6 +6,4 @@ Ce projet est une application Android pour le calcul des impôts locaux (saisie,
 
 Voici une vidéo de démonstration de l'application en cours de fonctionnement :
 
-<video src="calcul.mp4" controls="controls" width="100%">
-  Votre navigateur ne supporte pas la balise vidéo.
-</video>
+https://github.com/wissalmokdad222/LAB-2-Calculateur-d-imp-ts-locaux-Saisie-traitement-et-affichage/raw/main/calcul.mp4
